@@ -1,7 +1,7 @@
 
-# Jonathon
+# Jonathon jr.
 
-"Jonathon" is a handheld gaming console powered by a pi zero and modelled after the late DSi, Jonathon, who passed away when I was replacing the case and tore the LCD ribbon.
+"Jonathon Junior" or, "JJ" is a handheld gaming console powered by a pi zero and modelled after the late DSi, Jonathon, who passed away when I was replacing the case and tore the LCD ribbon.
 <img width="960" height="398" alt="Screenshot 2026-12-21 163527" src="https://github.com/user-attachments/assets/f278c101-a896-4fbc-91f7-e40a13e530a9" />
 
 ## Why I want to build this project:
