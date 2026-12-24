@@ -26,25 +26,25 @@ total_time: "~"
 
 Journal:
 
-Day1
+Day1:
  I scavenged my basement for a raspberry pi zero and an lcd screen I had lying around from when I was trying to fix Jonathon. I soldered the pi directly to the gpio connectors of the screen. I then measured out the screen and stuff so I could then start the first base of the design on Fusion 360.
 
- Day2
+ Day2:
   I found an even older HDMI to mini HDMI cable, and sticking with the dimensions trying to keep it skinny and body tea🥵. I ended up cutting it and resoldering it together with a soldering iron which has a tip that is like, 3mm wide. Very difficult, for 9mm of space. (wait until past me finds out I don't even need it in the future because the screen doesn't work with the pi zero)
 
- Day3
+ Day3:
    So uh turns out the screen doesn't work with the pi zero. very bummy. It kept flashing blue and I spent a lifetime trying to fix it. Turns out it works with the pi 3 and newer. I then found a screen by waveshare (waveshare I love you😍) and turns out I don't need the hdmi cable I wasted years of my lifespan on, since it uses only gpio connection. I also can't use the old pi zero now since the screen fried it the very first time I turned it on. Who genuinely makes a screen for "raspberry pi" and it doesn't work for the pi zero?
 
- Day4
+ Day4:
    Very stupid stuff, the screen dimensions given on amazon were all wrong and weird when compared with the given measurements and the screen aspect ratio. None of the math was adding up😭. I spent the good part of an hour just searching and comparing. I eventually landed on the waveshare one (bless waveshare) and started resizing all my measurements to it. Eventually, I finished more of the case and continued on.
 
- Day5
+ Day5:
   This entire day was spent on case design, with the "most productive design" series going on in my Fabricate journal. Almost 12 hours combined of all Fusion 360 case sessions. By the end, I was able to finish the scraps of the lower half and almost done most of the things for the upper half. Although, I'm still very unsure of the screen measurements, which means if they are wrong, I will have to resize everything again.
 
- Day6
+ Day6:
   So I started looking into power sources. All of them were too thick or didn't have what I needed so I found an old one lying around which just so happened to be almost perfect. It was ever so slightly too long, and I noticed a bit of a hang at the front of the battery bank. And so, I cut it open, just enough so it wouldn't fully expose the lithium ion battery inside, but just enough so the board for the ports were exposed. I then went through a bit of a hassle (written more in detail on fabricate) but eventually desoldered the USB-A port, and connected it to a micro-USB charger which I had cut open and soldered a switch into.
 
- Day7 
+ Day7:
   I thought I would be done case design by the end of today. Wrong... It took me another couple hours, and then I printed it out on my A1 mini as a test, just to see if everything fit (obviously not the top half, I don't have the screen yet). Turns out, I need to raise it by 7mm. 7mm! I thought this thing would be a chonker, not just in weight but because the lower half would be 27mm tall. I wanted it to stay thing and tea🥵 just like the DSi. Turns out, I'm not a multibillion dollar company, and I can't make the whole thing just 21.5mm tall😥. Back to the big Fusion and add 7mm to the height.
 
 pt2 of Day7:
