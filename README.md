@@ -1,3 +1,7 @@
+# Largest Text (H1 — ~2x body size)
+## Second Largest (H2 — ~1.5x body size)
+### Third Largest (H3 — ~1.25x body size)
+
 #Jonathon
 
 "Jonathon" is a handheld gaming console powered by a pi zero and modelled after the late DSi, Jonathon, who passed away when I was replacing the case and tore the LCD ribbon.
