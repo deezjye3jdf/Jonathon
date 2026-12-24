@@ -1,12 +1,9 @@
-# Largest Text (H1 — ~2x body size)
-## Second Largest (H2 — ~1.5x body size)
-### Third Largest (H3 — ~1.25x body size)
 
-##Jonathon
+## Jonathon
 
 "Jonathon" is a handheld gaming console powered by a pi zero and modelled after the late DSi, Jonathon, who passed away when I was replacing the case and tore the LCD ribbon.
 
-##Why I want to build this project:
+## Why I want to build this project:
 
 It has always been one of my goals and dreams to create something of my own, and when I discovered handheld gaming/modding, It was like love at first sight🤯. I have been pursuing this project for a long time, always with rough outlines in my head of everything I would need. When I finally got a 3d printer, I thought I could finally start chasing said dream. But now, after 7 years running, it would finally come to an end, when I finally finish this project. I have 31 days counting today to finish this project.
 
