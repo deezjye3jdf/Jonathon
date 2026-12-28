@@ -49,3 +49,6 @@ Day1:
 
 pt2 of Day7:
  I made up my mind and decided to finally add triggers. The main reason why I hadn't so far was simply because the battery took up too much space. Therefore, there was no room to implement the fancy placements needed for triggers. Now that I added some height, I could fit in triggers and play even more games!(not happening btw I'm only playing pokemon emerald)!
+
+Day8:
+ I got back on after 1-2 days, and immediately went back into fixing problems with the test print. Among many things, the form factor was troubling me the most, since the battery was pretty fat. Nonetheless, I worked, and the first iteration for the triggers were done. I also added a fan exhaust for a tiny fan I planned to add, since, this is a 3d printed case. I also added in the final ports and everything, like the USB-C charging port, the power switch, and that iconic DS LED bar(s) as battery indication.
