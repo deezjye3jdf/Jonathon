@@ -2,7 +2,7 @@
 # Jonathon jr.
 
 "Jonathon Junior" or, "JJ" is a handheld gaming console powered by a pi zero and modelled after the late DSi, Jonathon, who passed away when I was replacing the case and tore the LCD ribbon.
-<img width="960" height="398" alt="Screenshot 2026-12-21 163527" src="https://github.com/user-attachments/assets/f278c101-a896-4fbc-91f7-e40a13e530a9" />
+<img width="447" height="330" alt="Screenshot 2026-12-30 141146" src="https://github.com/user-attachments/assets/79e2661f-ba17-4729-ad74-e61ee6a06bdc" />
 
 ## Why I want to build this project:
 
@@ -18,8 +18,11 @@ I've always thought of things mechanically, so when I decided the project was to
 
 created_at: "2026-01-12"
 
-total_time: "~"
+total_time: "24h 12m"
 
+<img width="401" height="329" alt="Screenshot 2026-12-30 141131" src="https://github.com/user-attachments/assets/71c5e07e-f069-45ca-bd12-def02cec5a6e" />
+<img width="408" height="304" alt="Screenshot 2026-12-30 141201" src="https://github.com/user-attachments/assets/3dfa0395-f7f3-4faa-9c51-b46df61afeb9" />
+<img width="407" height="318" alt="Screenshot 2026-12-30 141217" src="https://github.com/user-attachments/assets/6c6eb40d-0d6e-4f45-bc39-f5ac36843fac" />
 
 -----------------------------------------------------------------------------------------
 
